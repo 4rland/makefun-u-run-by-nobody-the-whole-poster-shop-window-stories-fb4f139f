@@ -10,9 +10,10 @@ The Whole Poster: Shop Window Stories — a make.fun bounty entry.
 
 `main.py` reads the story of a shop window poster (`entry.txt`) written for
 The Dog Ear, a second-hand bookshop: the words on the poster, what one sees in
-the window, who was hired, and the first customer's price and promise. It
-checks the text is 1 to 1000 UTF-8 characters and not only white space, then
-writes it to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
+the window, who was hired, and the first customer's price and promise. The
+text is the round-2 story, 755 characters, ending "chosen twice, code 309AA0".
+`main.py` checks the text is 1 to 1000 UTF-8 characters and not only white
+space, then writes it to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`).
 
 ## Run
 

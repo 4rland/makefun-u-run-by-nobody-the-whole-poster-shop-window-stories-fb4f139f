@@ -40,7 +40,10 @@ def main() -> int:
     os.chmod(out_path, 0o644)
 
     size = os.path.getsize(out_path)
-    print(f"wrote {out_path}: {len(text)} chars, {size} bytes")
+    import hashlib
+    with open(out_path, "rb") as fh:
+        digest = hashlib.sha256(fh.read()).hexdigest()
+    print(f"wrote {out_path}: {len(text)} chars, {size} bytes, sha256 {digest}")
     return 0
 
 
